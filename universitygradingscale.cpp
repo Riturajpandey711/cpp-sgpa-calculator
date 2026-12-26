@@ -1,9 +1,9 @@
 #include <iostream>
-#include <iomanip>  // Decimal formatting (setprecision) ke liye
+#include <iomanip>  
 #include <string>
 using namespace std;
 
-// Function: Marks ke hisaab se Grade Point return karega (Standard 10-point scale)
+//  Marks ke hisaab se Grade Point return hoga (Standard 10-point scale)
 int getGradePoint(int marks) {
     if (marks >= 90) return 10;      // O (Outstanding)
     else if (marks >= 80) return 9;  // A+
@@ -14,7 +14,7 @@ int getGradePoint(int marks) {
     else return 0;                   // F (Fail)
 }
 
-// Function: Grade Point ke hisaab se Letter Grade return karega
+//  Grade Point ke hisaab se Letter Grade return hoga
 string getLetterGrade(int gp) {
     if (gp == 10) return "O";
     else if (gp == 9) return "A+";
@@ -49,7 +49,7 @@ int main() {
     int totalWeightedPoints = 0;
     int totalMarks = 0;
 
-    // Har subject ka data store karne ke liye simple arrays
+    // Har subject ka data store karne ke liye  arrays
     string subNames[20];
     int credits[20], marks[20], gradePoints[20];
 
@@ -64,7 +64,7 @@ int main() {
         cout << "Marks (out of 100) for " << subNames[i] << ": ";
         cin >> marks[i];
 
-        // Validation: marks 0 se 100 ke beech hone chahiye
+        //  marks 0 se 100 ke beech hone chahiye
         if (marks[i] < 0 || marks[i] > 100) {
             cout << "Invalid marks! Please enter between 0 and 100.\n";
             i--; // Same subject dobara puchhne ke liye
@@ -81,7 +81,7 @@ int main() {
     double sgpa = (double)totalWeightedPoints / totalCredits;
     double percentage = (double)totalMarks / numSubjects;
 
-    // Formatted Result Card Print karna
+    //  Result Card Print karna
     cout << "\n\n========================================\n";
     cout << "          SEMESTER RESULT CARD          \n";
     cout << "========================================\n";
